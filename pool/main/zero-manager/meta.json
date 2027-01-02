@@ -1,6 +1,6 @@
 {
   "title": "Zero Manager",
-  "summary": "Beginner-friendly EN/ZH app manager & system guardian for CardputerZero.",
+  "summary": "EN/ZH system diagnostics & rescue toolkit: task manager, disk analyzer, TF benchmark, Wi-Fi/SSH check & 46-key tester.",
   "categories": [
     "System Tools"
   ],
@@ -10,7 +10,7 @@
     "screenshots/03_apps.png",
     "screenshots/04_status_power.png"
   ],
-  "description": "A lightweight, beginner-friendly bilingual (EN / zh-CN) app manager and system guardian for M5Stack CardputerZero. Runs natively on /dev/fb_lcd (320x170 RGB565) with FreeType CJK rendering and tca8418c physical keyboard controls (F/Z/X/C arrow keys, Tab instant EN/ZH toggle on Home). Includes Health Check (0-100 score with jump-to-fix), fast batched App Manager (search, hide, uninstall, purge, protected packages), Fix Center (repair dpkg, broken pkgs, orphan icons, leftover configs, restart APPLaunch), Network Rescue (Wi-Fi, IP, DNS, cardputer.cc), Storage Cleaner with animated progress, Startup Manager, App List Backup, and Status & Power (NTP time sync, safe reboot & shutdown).",
+  "description": "A lightweight, beginner-friendly bilingual (EN / zh-CN) system diagnostics and rescue toolkit for M5Stack CardputerZero. Runs natively on /dev/fb_lcd (320x170 RGB565) with FreeType CJK rendering and tca8418c physical keyboard controls (F/Z/X/C arrow keys, Tab instant EN/ZH toggle on Home). Includes Health Check (0-100 score with jump-to-fix), Mini Task Manager (top RAM processes, safe stop), Quick App Launch & Favorites (launch, pin, info, hide/unhide icons — does not uninstall other apps), Fix Center (repair dpkg, restart APPLaunch), Enhanced Network Diagnostics (Wi-Fi, IP, DNS, cardputer.cc, SSH, ping latency), Storage Cleaner & TF Card Speed Test (8MB read/write MB/s), Big File Disk Analyzer, Hardware Diagnostics (CPU temp, kernel, 46-key tester, RGB screen dead-pixel test), Startup Manager, App List Backup, and Status & Power (NTP sync, restart desktop, safe reboot & shutdown).",
   "license": "MIT",
   "source_repo": "https://github.com/wwhebian-sudo/zero-manager",
   "icon": "zero-manager.png",
@@ -31,9 +31,9 @@
   "locales": {
     "zh-CN": {
       "title": "Zero 管家",
-      "summary": "面向 CardputerZero 的中英双语应用管理与系统体检工具。"
+      "summary": "面向 CardputerZero 的中英双语系统体检与急救工具（进程/内存、大文件分析、TF 测速、网络诊断、46 键测试）。"
     }
   },
   "published_at": "2026-12-28T11:09:32+00:00",
-  "updated_at": "2026-12-28T11:09:32+00:00"
+  "updated_at": "2027-01-02T15:18:00+00:00"
 }
