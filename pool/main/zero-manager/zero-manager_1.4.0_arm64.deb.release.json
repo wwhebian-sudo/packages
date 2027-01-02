@@ -1,0 +1,11 @@
+{
+  "filename": "zero-manager_1.4.0_arm64.deb",
+  "url": "https://github.com/wwhebian-sudo/zero-manager/releases/download/v1.4.0/zero-manager_1.4.0_arm64.deb",
+  "sha256": "c4e7191023c9b763ad75e58387d45f8277138e8ee113ca048ff44574d06fbcf5",
+  "size": 165646,
+  "package": "zero-manager",
+  "version": "1.4.0",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}
